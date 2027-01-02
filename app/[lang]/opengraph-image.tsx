@@ -72,7 +72,7 @@ export default function OpengraphImage() {
             Xinlong Li
           </div>
           <div style={{ marginTop: 20, fontSize: 36, color: "#9aa5b1" }}>
-            Robot Motion Control · Real-time Embedded Systems
+            Motion Control · Robotics & Industrial Control
           </div>
           <div
             style={{

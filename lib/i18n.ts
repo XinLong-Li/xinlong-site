@@ -49,6 +49,7 @@ type Dictionary = {
     greeting: string;
     name: string;
     role: string;
+    direction: string;
     bio: string;
     skills: string[];
     featuredBlog: string;
@@ -141,7 +142,7 @@ export function formatFooter(
 export const dictionaries: Record<Lang, Dictionary> = {
   zh: {
     siteName: "李新龙",
-    siteDescription: "专注于机器人运动控制与嵌入式系统开发",
+    siteDescription: "专注于运动控制（机器人与工业控制）与嵌入式系统开发",
     nav: {
       blog: "博客",
       moments: "瞬间",
@@ -166,8 +167,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
     home: {
       greeting: "你好，我是",
       name: "李新龙",
-      role: "嵌入式软件工程师 / 机器人运动控制",
-      bio: "专注于机器人运动控制、机械臂开发和实时嵌入式系统。致力于将控制算法与硬件完美结合，实现高精度、高可靠性的自动化解决方案。",
+      role: "嵌入式软件工程师",
+      direction: "方向：运动控制（机器人 · 工业控制）",
+      bio: "专注于运动控制方向，面向机器人与工业控制场景，同时深耕实时嵌入式系统开发。致力于将控制算法与硬件紧密结合，实现高精度、高可靠性的运动控制解决方案。",
       skills: [
         "C/C++",
         "ROS/ROS2",
@@ -322,8 +324,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
     home: {
       greeting: "Hi, I am",
       name: "Xinlong Li",
-      role: "Embedded Software Engineer / Robot Motion Control",
-      bio: "Specializing in robot motion control, robotic arm development, and real-time embedded systems. Committed to seamlessly integrating control algorithms with hardware for high-precision, highly reliable automation solutions.",
+      role: "Embedded Software Engineer",
+      direction: "Focus: Motion Control (Robotics · Industrial Control)",
+      bio: "Focused on motion control for robotics and industrial control, alongside real-time embedded systems. Dedicated to tightly integrating control algorithms with hardware to deliver high-precision, highly reliable motion control solutions.",
       skills: [
         "C/C++",
         "ROS/ROS2",

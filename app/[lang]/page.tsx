@@ -45,6 +45,9 @@ export default async function HomePage({
             <h2 className="mt-3 text-lg font-medium text-fg-muted sm:text-2xl">
               {t.home.role}
             </h2>
+            <p className="mt-2 font-mono text-sm text-fg-subtle">
+              {t.home.direction}
+            </p>
             <p className="mt-5 max-w-prose leading-relaxed text-fg-muted">
               {t.home.bio}
             </p>
